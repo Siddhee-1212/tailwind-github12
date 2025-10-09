@@ -1,6 +1,7 @@
 import Navbar from "../../components/Navbar";
 import imgBike from "../../assets/bike.png";
 import FeaturesSection from "../../components/FeaturesSection";
+import  ReviewsSection from "../../components/ReviewsSection";
 
 
 function Home() {
@@ -27,12 +28,13 @@ function Home() {
         </h1>
 
         <p className="text-center text-2xl text-gray-700 max-w-3xl mx-auto">
-          Explore a city like never before with our bicycle rental service.
-          Whether you are a local or a tourist, we offer a wide range of bicycles
-          to suit your needs.
+          Experience the freedom of the open road with our reliable and
+          affordable car rental services. Whether you're planning a weekend getaway
+          or need a vehicle for business, we've got you covered.
         </p>
       </div>
       < FeaturesSection/>
+      < ReviewsSection/>
     </div>
 
   );
