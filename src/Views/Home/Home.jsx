@@ -14,7 +14,7 @@ function Home() {
         />
 
         <h1 className="text-center text-4xl font-bold my-6 text-gray-900">
-          Rent a Bicycle with{" "}
+          Rent a Car with{" "}
           <span className="bg-[#A46BC3] px-4 py-1 rounded-md text-white">
             Ease
           </span>{" "}
