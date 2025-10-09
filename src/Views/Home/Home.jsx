@@ -1,5 +1,7 @@
 import Navbar from "../../components/Navbar";
 import imgBike from "../../assets/bike.png";
+import FeaturesSection from "../../components/FeaturesSection";
+
 
 function Home() {
   return (
@@ -30,7 +32,9 @@ function Home() {
           to suit your needs.
         </p>
       </div>
+      < FeaturesSection/>
     </div>
+
   );
 }
 
