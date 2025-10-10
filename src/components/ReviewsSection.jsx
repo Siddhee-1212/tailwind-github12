@@ -1,21 +1,20 @@
 import ReviewsCard from "./ReviewsCard";
+
 function ReviewsSection() {
-
   const REVIEWS_CONFIG = [
-  {
-    name: "John Doe",
-    review: "Great service and affordable prices",
-    rating: 5,
-    avtar: "https://i.pravatar.cc/150?img=1",   // sample avatar
-  },
-  {
-    name: "Jane Smith",
-    review: "Wide selection of vehicles to choose from",
-    rating: 4,
-    avtar: "https://i.pravatar.cc/150?img=2",
-  }
-];
-
+    {
+      name: "Joya Doe",
+      review: "Great service and affordable prices",
+      rating: 5,
+      avatar: "https://i.pravatar.cc/150?img=6", // sample avatar
+    },
+    {
+      name: "Jane Smith",
+      review: "Wide selection of vehicles to choose from",
+      rating: 4,
+      avatar: "https://i.pravatar.cc/150?img=9",
+    },
+  ];
 
   return (
     <div className="py-16 bg-gray-50">
@@ -23,20 +22,19 @@ function ReviewsSection() {
         What Our Customers Say
       </h2>
 
-      {REVIEWS_CONFIG.map((reviewObj) => {
-        const { name, review, rating,avtar } = reviewObj;
-        return (
+      <div className="flex flex-wrap justify-center">
+        {REVIEWS_CONFIG.map(({ name, review, rating, avatar }) => (
           <ReviewsCard
             key={name}
             name={name}
             review={review}
             rating={rating}
+            avatar={avatar}   // ✅ FIXED
           />
-        );
-      })}
+        ))}
+      </div>
     </div>
   );
 }
-
 
 export default ReviewsSection;

@@ -32,6 +32,8 @@ function Home() {
           affordable car rental services. Whether you're planning a weekend getaway
           or need a vehicle for business, we've got you covered.
         </p>
+
+        <button className="mt-6 bg-[#A46BC3] text-white px-6 py-3 rounded-md hover:bg-[#8e54a1] block mx-auto">Explore Cars🚗</button>
       </div>
       < FeaturesSection/>
       < ReviewsSection/>
