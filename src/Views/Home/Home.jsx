@@ -2,6 +2,7 @@ import Navbar from "../../components/Navbar";
 import imgBike from "../../assets/bike.png";
 import FeaturesSection from "../../components/FeaturesSection";
 import  ReviewsSection from "../../components/ReviewsSection";
+import {Link} from "react-router-dom";
 
 
 function Home() {
@@ -33,7 +34,12 @@ function Home() {
           or need a vehicle for business, we've got you covered.
         </p>
 
-        <button className="mt-6 bg-[#A46BC3] text-white px-6 py-3 rounded-md hover:bg-[#8e54a1] block mx-auto">Explore Cars🚗</button>
+        <Link
+          to="/explore"
+          className="bg-violet-600 text-white w-[120px] p-3 text-lg rounded-lg hover:bg-violet-700 transition-colors duration-300 font-medium block mx-auto mt-8 text-center"
+        >
+          Explore Now🚘
+        </Link>
       </div>
       < FeaturesSection/>
       < ReviewsSection/>
